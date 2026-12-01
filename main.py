@@ -47,7 +47,8 @@ def write_entry(path="/output/entry.txt"):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
-    # Deterministic self-check: re-read the file and require an exact match.
+    # Self-check: re-read the file and require an exact match, so a
+    # truncated or mangled write can never pass silently.
     with open(path, "r", encoding="utf-8") as f:
         written = f.read()
     assert written == ENTRY, "output file does not match the validated entry"

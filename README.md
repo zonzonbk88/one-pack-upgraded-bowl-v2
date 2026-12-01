@@ -28,7 +28,7 @@ The upgrade idea: miso gives savoury depth, butter gives richness, chilli oil gi
 python3 main.py
 ```
 
-Python 3, standard library only. Writes the entry to `/output/entry.txt`.
+Python 3, standard library only. Writes the entry to `/output/entry.txt` and re-reads it to confirm an exact match.
 
 MIT licensed — see `LICENSE`.
 

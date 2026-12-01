@@ -50,7 +50,7 @@ Wins: A 4, B 3, D 2, E 1, C 0. **Top 2: A (miso-butter) and B (peanut-chilli).**
 ## Step 3 — Polish round (both written out in full, ~1000-char budget)
 
 - A v1 (first full draft, written in this session and measured by running `main.py`): 960 chars — inside the gate, no trimming needed. B was drafted in outline form only; a full write-up of it runs ~1040 chars before tightening, ~968 after the same pass.
-- Final duel A vs B: criterion 1 tie (both exact, one pack, timed steps); criterion 2 A by a hair (miso-butter creaminess reads richer and more balanced than peanut butter, which risks stickiness); criterion 3 A clearly (miso-butter is the fresher idea; peanut noodles are a familiar trope); criterion 4 tie; criterion 5 A by a hair (tip "never boil miso, heat dulls it" is a genuine technique insight). **Winner: A, miso-butter.**
+- Final duel A vs B: criterion 1 tie (both exact, one pack, timed steps); criterion 2 A by a hair (miso-butter creaminess reads richer and more balanced than peanut butter, which risks stickiness); criterion 3 A clearly (miso-butter is the fresher idea; peanut noodles are a familiar trope); criterion 4 tie; criterion 5 A by a hair (tip "never boil miso, heat dulls it" is a genuine technique insight — it tells the cook *why* the order matters, not just what to do). **Winner: A, miso-butter.**
 
 ## Step 4 — Round-1 stress test (chosen recipe vs 3 decent self-written baselines)
 
