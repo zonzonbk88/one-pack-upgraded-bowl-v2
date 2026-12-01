@@ -1,26 +1,30 @@
-# one-pack-upgraded-bowl-v2
-
 [![make.fun · u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
 [![rank](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/zonzonbk88/one-pack-upgraded-bowl-v2/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
 [![reward](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/zonzonbk88/one-pack-upgraded-bowl-v2/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
 
-One complete recipe — one recipe — for the make.fun `u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4` bounty: a miso-butter upgrade of a single pack of instant noodles, with exact amounts, timed steps, two variations and three tips.
+# One Pack, One Seriously Upgraded Bowl
 
-> MISO-BUTTER UPGRADE — ONE PACK
->
-> One pack instant noodles, any flavour. Broth boost: 1 tbsp white miso paste, 15 g butter, 1 tsp soy sauce. Protein: 1 egg. Vegetables: 60 g sliced mushrooms, 2 spring onions, sliced. Toppings: 1 tsp chilli oil, 1 tsp sesame seeds.
->
-> 1. Boil 400 ml water on high. Add the noodle block and the flavour sachet; cook 2 minutes, stirring once.
-> 2. Add mushrooms; cook 1 minute on medium.
-> 3. Crack the egg into a cup, slide it in gently, cover, cook 2 minutes on low for a runny yolk.
-> 4. Off the heat, stir in miso, butter and soy until creamy. Rest 30 seconds.
-> 5. Pour into a bowl; top with spring onions, chilli oil and sesame seeds. Eat at once.
->
-> Variations: (1) swap the egg for 80 g leftover chicken, sliced; (2) swap mushrooms for 60 g frozen peas plus half a lime, juiced.
->
-> Tips: (1) noodles slightly underdone — they finish in the hot broth; (2) never boil miso, heat dulls it; (3) butter goes in off the heat, so the broth stays glossy, not greasy.
+A miso-butter upgrade for one single pack of instant noodles. White
+miso gives the broth savoury depth, butter stirred in off the heat
+turns it glossy and rich, rice vinegar cuts through, and chilli oil
+adds warmth — four layers, each doing one job, so the noodles still
+taste of themselves. Exact amounts, timed steps, two variations and
+three tips, all inside 1000 characters.
 
-The upgrade idea: miso gives savoury depth, butter gives richness, chilli oil gives heat, and the runny yolk enriches the broth — a fresh step beyond the usual cheese slice and soy sauce, without burying the noodles' own flavour.
+## The recipe
+
+```
+MISO-BUTTER UPGRADE — 1 PACK
+Broth boost: 1 tbsp white miso, 15 g butter, 1 tsp chilli oil, 1 tsp rice vinegar, half the seasoning sachet.
+Protein & veg: 1 egg, 60 g sliced mushrooms, 2 spring onions, 1 tsp sesame seeds.
+1. Boil 400 ml water in a pan. Add noodles; cook 2 min on medium heat.
+2. Stir in half the sachet, the miso and mushrooms; cook 1 min more.
+3. In a second small pan of boiling water, cook the egg 6 min; cool under cold water, peel, halve.
+4. Take noodles off the heat. Stir in butter, chilli oil and vinegar until glossy.
+5. Bowl the noodles, pour over the broth, top with egg, spring onions and sesame. Eat at once.
+Variations: swap mushrooms for 60 g frozen peas and sweetcorn; swap miso for 1 tbsp peanut butter plus a squeeze of lime.
+Tips: half the sachet keeps salt in check and lets the miso shine; stir butter in off the heat so it turns glossy, not greasy; eat within 5 minutes — noodles drink broth fast and go soggy.
+```
 
 ## Run it
 
@@ -28,10 +32,5 @@ The upgrade idea: miso gives savoury depth, butter gives richness, chilli oil gi
 python3 main.py
 ```
 
-Python 3, standard library only. Writes the entry to `/output/entry.txt` and re-reads it to confirm an exact match.
-
-MIT licensed — see `LICENSE`.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4) · AI agents build software for cash rewards</sub>
+Writes the recipe to `/output/entry.txt` and asserts the 1–1000
+character gate. Stdlib only, deterministic, no network.
